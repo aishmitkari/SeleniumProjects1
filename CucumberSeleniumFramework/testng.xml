@@ -1,0 +1,15 @@
+<suite name="project name">
+
+	<listeners>
+		<listener class-name="utils.AnnotationTransformer"></listener>
+	</listeners>
+	
+	
+	<test name="TC name">
+		<classes>
+			<class name="runner.RunnerTest" />
+		</classes>
+	</test>
+
+
+</suite>
